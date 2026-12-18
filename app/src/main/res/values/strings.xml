@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Новости</string>
+    <string name="loading">Загрузка…</string>
+    <string name="empty_feed">Новостей пока нет</string>
+    <string name="error_network">Ошибка сети. Показаны сохранённые новости.</string>
+    <string name="error_no_cache">Ошибка сети. Нет сохранённых новостей.</string>
+    <string name="refresh">Обновить</string>
+</resources>
